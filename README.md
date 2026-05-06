@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # flutter_e_commerce_style
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# E_commerce
+>>>>>>> 4bd544e3e611cf7034403a06ca2142cb45cda7ac
